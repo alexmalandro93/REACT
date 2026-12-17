@@ -78,7 +78,7 @@ const Cart = ({ cart, changeQuantity, removeItem }) => {
             </div>
           </div>
         </div>
-        {cart.length > 0 && <div className="total">
+        cart.length > 0 && <div className="total">
           <div className="total__item total__sub-total">
             <span>Subtotal</span>
             <span>${(total() * 0.9).toFixed(2)}</span>
@@ -94,7 +94,7 @@ const Cart = ({ cart, changeQuantity, removeItem }) => {
           onClick={() => alert(`Haven't gpt around to doing this :(`)}>
             Proceed to Checkout
           </button>
-        </div>}
+        </div>
       </div>
     </main>
   </div>
