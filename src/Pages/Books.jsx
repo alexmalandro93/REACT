@@ -1,5 +1,5 @@
-import React from 'react';
-import { books } from '../data';
+import React, { useState } from 'react';
+import { Book } from "../components/UI/Book";
 
 const Books = ({ books: initialBooks }) => {
   const [books, setBooks] = useState(initialBooks);
@@ -47,9 +47,9 @@ const Books = ({ books: initialBooks }) => {
               </select>
             </div>
             <div className="books">
-              {
+              {books.map((book) => (
                <Book book={book} key={book.id} />
-              }
+              ))}
             </div>
           </div>
         </div>

@@ -14,4 +14,4 @@ const rating= ({ rating }) => {
   );
 };
 
-export default Rating;  
+export default rating;  

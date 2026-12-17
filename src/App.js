@@ -1,6 +1,6 @@
 import Nav from './components/Nav';
 import React, { useState } from "react";
-import Footer from '../components/Footer';
+import Footer from './components/Footer';
 import {BrowserRouter as Router, Route } from 'react-router-dom'
 import Home from './Pages/Home';
 import Books from './Pages/Books';  
@@ -12,7 +12,14 @@ function App() {
   const [cart, setCart] = useState([]);
 
 function addToCart(book) {
-  setCart([...cart,{ ...book, quantity: 1 }])
+  setCart((currentCart) => {
+    if (currentCart.some((item) => item.id === book.id)) {
+      return currentCart;
+    }
+
+    return [...currentCart, { ...book, quantity: 1 }];
+  });
+}
 }
 
 function changeQuantity(book, quantity) {
