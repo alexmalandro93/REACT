@@ -65,7 +65,7 @@ useEffect (() => {
       </div>
     </Router>
   );
-}
+
 
 export default App;
  

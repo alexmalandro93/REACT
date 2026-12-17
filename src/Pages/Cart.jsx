@@ -36,10 +36,10 @@ const Cart = ({ cart, changeQuantity, removeItem }) => {
             <div className="cart__body">
               {cart.map((book => (
                 <div className="cart__item" key={book.id}>
-                  <img src={book.url} alt={book.title} />
+                 <img src={book.url} alt={book.title} />
                   <span>{book.title}</span>
-                  ))}
                   </div>
+                  ))}                
                 <div className="cart__book">
                   <img src={book.url}
                   className="cart__book--img" 
